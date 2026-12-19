@@ -1,7 +1,18 @@
 {
   "titulo": "Verdade ou\nmentira deslavada?",
-  "fala": "E aí, mah?! Tu consegue separar os causos do Ceará que aconteceram dos que são conversa fiada?",
+  "fala": "Eu vivo caindo nos teus causos, mah. Agora é tua vez de desconfiar. Separei uns causos do Ceará e mudei um detalhe aqui e ali. Quero ver se tu pega as mentiras deslavadas.",
   "cor": "#f3bd5a",
-  "cartelaVerdade": "Verdade?",
-  "cartelaMentira": "Mentira\ndeslavada?"
+  "ilustracao": "assets/envelope.png",
+  "carta": {
+    "saudacao": "E aí, mah?!",
+    "paragrafos": [
+      "Sempre admirei o teu jeito de contar história. Tu começa com a coisa mais besta do mundo, tipo “eu tava indo comprar pão”, e, quando a gente percebe, já quer saber que padaria era essa, quem tu encontrou no caminho e o que aconteceu depois. O_O Eu teria contado em duas frases. Na tua voz, vira uma história épica!",
+      "Parte da graça é tentar adivinhar onde termina o acontecido e onde começam as mentiras deslavadas! A gente desconfia justamente daquele detalhe que parece inventado demais. Aí vai ver e era verdade. O pior é que, na história seguinte, a gente cai de novo.",
+      "E no meio da risada, quase sem perceber, a gente aprende. Tu começa contando um causo e, daqui a pouco, eu tô ouvindo sobre a história da música cearense ou descobrindo alguma coisa sobre o Ceará que eu nunca tinha ouvido antes. Admiro a naturalidade com que tu compartilha o que sabe, a mesma de quando pega o violão pra cantar um forrozin. Dá pra sentir o carinho que tu tem pelas tuas raízes nas músicas que tu escolhe, nas histórias que tu conta e no trabalho que tu faz na BECE impactando tanta gente _o/.",
+      "Te ouvir me inspira a olhar com mais curiosidade pras coisas do dia a dia. Às vezes uma coisa passa batida pra mim e eu penso que, se tu tivesse lá, já teria reparado num detalhe que rendia um causo inteiro.",
+      "Torço muito pra que tu encontre mais espaço pra contar tuas histórias. Quero estar lá um dia, no meio de gente te ouvindo pela primeira vez, e ver o pessoal cair na mesma armadilha da padaria.",
+      "Te desejo tudo de bom =*****"
+    ],
+    "assinatura": "Um abraço,\nTeu amigo secreto"
+  }
 }

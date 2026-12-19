@@ -147,22 +147,27 @@ h1 {
 .brilho-dois { right: 8%; top: 12%; }
 .brilho-tres { right: 7%; bottom: 12%; width: .8rem; }
 
-.cartelas { display: grid; justify-items: center; gap: .6rem; }
-.cartelas span {
+.quadro.abertura { min-height: 0; }
+.quadro.abertura img { max-height: clamp(5.75rem, 24vw, 8rem); }
+
+.carta {
+  margin-top: 1.15rem;
+  padding: clamp(1.1rem, 4.2vw, 2rem);
   border: 2px solid var(--tinta);
-  border-radius: .62rem;
-  box-shadow: 3px 3px 0 var(--tinta);
-  padding: .42rem .74rem;
-  background: var(--verde);
-  font-weight: 900;
-  font-size: clamp(.85rem, 3.4vw, 1.45rem);
-  line-height: 1.02;
-  text-align: center;
-  text-transform: uppercase;
-  white-space: pre-line;
-  transform: rotate(-8deg) translateX(-8%);
+  border-radius: 1.3rem;
+  background: var(--creme) var(--textura, none) repeat;
+  font: 400 clamp(1rem, 2.4vw, 1.125rem)/1.66 Georgia, serif;
+  overflow-wrap: anywhere;
 }
-.cartelas span:nth-child(2) { background: var(--rosa); transform: rotate(7deg) translateX(17%); }
+.carta p { margin: 0; }
+.carta p + p { margin-top: 1em; }
+.carta footer {
+  margin-top: 1.15em;
+  padding-top: .85em;
+  border-top: 1px solid #c8ac72;
+  font-style: italic;
+  white-space: pre-line;
+}
 
 .carimbo {
   --tinta-carimbo: #225338;
@@ -221,6 +226,12 @@ h1 {
 
 .fala, .revelacao p { margin: 0 auto; max-width: 47ch; }
 .fala { font-size: clamp(1rem, 3.6vw, 1.25rem); line-height: 1.4; font-weight: 700; text-wrap: pretty; }
+.ponte {
+  margin: 0 0 .5rem;
+  color: var(--ouro);
+  font: 700 clamp(1.35rem, 4.5vw, 2rem)/1.1 Georgia, serif;
+  text-wrap: balance;
+}
 .palpites { display: grid; grid-template-columns: 1fr 1.3fr; gap: .58rem; margin-top: .95rem; }
 .opcao, .seguir {
   min-height: 48px;

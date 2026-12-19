@@ -92,11 +92,19 @@ function tocarEfeito(acertou) {
 
 function mostrarInicio() {
   prepararQuadro(inicio);
-  titulo.textContent = inicio.titulo;
+  quadro.classList.add("abertura");
+  titulo.textContent = inicio.carta.saudacao;
+  const textoCarta = obter("carta-texto");
+  for (const texto of inicio.carta.paragrafos) {
+    const paragrafo = document.createElement("p");
+    paragrafo.textContent = texto;
+    textoCarta.append(paragrafo);
+  }
+  obter("assinatura").textContent = inicio.carta.assinatura;
+  obter("carta").hidden = false;
+  obter("ponte").textContent = inicio.titulo;
+  obter("ponte").hidden = false;
   fala.textContent = causos.length ? inicio.fala : jogo.textos.semCausos;
-  obter("cartela-verdade").textContent = inicio.cartelaVerdade;
-  obter("cartela-mentira").textContent = inicio.cartelaMentira;
-  obter("cartelas").hidden = Boolean(inicio.ilustracao);
   obter("seguir-texto").textContent = jogo.textos.comecar;
   seguir.hidden = !causos.length;
   atualizarPlacar();
@@ -114,7 +122,6 @@ function mostrarPergunta() {
   rodada.hidden = false;
   fala.textContent = causo.fala;
   fala.hidden = false;
-  obter("cartelas").hidden = true;
   carimbo.hidden = true;
   revelacao.hidden = true;
   seguir.hidden = true;
@@ -124,6 +131,9 @@ function mostrarPergunta() {
 }
 
 function comecar() {
+  quadro.classList.remove("abertura");
+  obter("ponte").hidden = true;
+  obter("carta").hidden = true;
   if (somPreferido && musica.paused) tocar(musica);
   ordem = [...causos];
   if (jogo.embaralhar) {
