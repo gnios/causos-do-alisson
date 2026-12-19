@@ -5,9 +5,13 @@
     "slides/01-bode-ioio.json",
     "slides/02-labirinto.json",
     "slides/03-pau-da-bandeira.json",
-    "slides/04-jericoacoara.json",
     "slides/05-profetas-da-chuva.json",
-    "slides/06-nao-me-deixes.json"
+    "slides/06-nao-me-deixes.json",
+    "slides/07-espedito-seleiro.json",
+    "slides/08-eclipse-de-sobral.json",
+    "slides/09-jangadeiros.json",
+    "slides/10-antonio-hortencio.json",
+    "slides/11-garrafinhas-de-areia.json"
   ],
   "embaralhar": true,
   "assets": {

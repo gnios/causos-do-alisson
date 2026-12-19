@@ -1,0 +1,11 @@
+{
+  "lugar": "Nova Olinda",
+  "titulo": "A tinta do sertão",
+  "fala": "Quando precisou colorir o couro, Mestre Espedito Seleiro fez a tinta marrom com casca de angico e tirou o vermelho do urucum.",
+  "verdade": true,
+  "revelacao": "Foi o próprio Espedito quem contou. Ele também pôs couro na lama de um açude e usou água passada por cinza de catingueira pra clarear o material.",
+  "fonte": "Governo do Ceará · relato de Espedito Seleiro",
+  "url": "https://www.ce.gov.br/2022/03/18/reconhecimento-a-arte-do-mestre-espedito-seleiro/",
+  "cor": "#efae68",
+  "ilustracao": "assets/couro.png"
+}

@@ -1,0 +1,11 @@
+{
+  "lugar": "Sobral",
+  "titulo": "De onde ele viu o eclipse?",
+  "fala": "Em 1919, o astrônomo Arthur Eddington viu o eclipse de Sobral com os próprios olhos. Outra equipe britânica observou o mesmo eclipse na Ilha do Príncipe.",
+  "verdade": false,
+  "revelacao": "As duas expedições existiram, mas Eddington foi pra Ilha do Príncipe, na África. A equipe britânica que veio a Sobral era a de Charles Davidson e Andrew Crommelin.",
+  "fonte": "Museu de Astronomia e Ciências Afins",
+  "url": "https://www.gov.br/mast/pt-br/imagens/publicacoes/2021/livro-eclipse-sobral-digital.pdf#page=64",
+  "cor": "#a3c4e0",
+  "ilustracao": "assets/eclipse.png"
+}
