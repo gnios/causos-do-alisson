@@ -7,6 +7,8 @@ const palpites = obter("palpites");
 const revelacao = obter("revelacao");
 const veredito = obter("veredito");
 const seguir = obter("seguir");
+const painelResultado = obter("resultado");
+const tituloResultado = obter("resultado-titulo");
 const quadro = obter("quadro");
 const carimbo = obter("carimbo");
 const trilha = obter("trilha-rodadas");
@@ -103,6 +105,8 @@ function mostrarInicio() {
 function mostrarPergunta() {
   const causo = ordem[indice];
   tela = "pergunta";
+  gibi.classList.remove("encerrado");
+  painelResultado.hidden = true;
   prepararQuadro(causo);
   titulo.textContent = causo.titulo;
   rodada.textContent = formatar(jogo.textos.rodada, {
@@ -169,22 +173,20 @@ function responder(palpite) {
 
 function mostrarResultado() {
   tela = "fim";
-  prepararQuadro(resultado);
   const pontos = respostas.filter(Boolean).length;
-  const valores = { pontos, total: ordem.length };
-  titulo.textContent = formatar(resultado.titulo, valores);
-  rodada.textContent = resultado.rotulo;
-  carimbo.dataset.tipo = "placar";
-  carimbo.textContent = formatar(resultado.carimbo, valores);
-  fala.textContent = pontos === ordem.length ? resultado.falaPerfeita : resultado.fala;
-  fala.hidden = false;
-  revelacao.hidden = true;
-  obter("seguir-texto").textContent = jogo.textos.recomecar;
-  titulo.focus();
+  const total = ordem.length;
+  tituloResultado.textContent = resultado.titulo;
+  obter("resultado-acertos").textContent = formatar(resultado.acertos, { pontos, total });
+  obter("resultado-erros").textContent = total - pontos;
+  obter("resultado-fala").textContent = pontos === total ? resultado.falaPerfeita : resultado.fala;
+  gibi.classList.add("encerrado");
+  painelResultado.hidden = false;
+  tituloResultado.focus();
 }
 
+obter("recomecar").addEventListener("click", comecar);
 seguir.addEventListener("click", () => {
-  if (tela === "inicio" || tela === "fim") {
+  if (tela === "inicio") {
     comecar();
   } else if (tela === "revelacao") {
     indice++;
@@ -216,13 +218,16 @@ async function carregar() {
   obter("painel").setAttribute("aria-label", textos.rotuloPainel);
   som.setAttribute("aria-label", textos.rotuloSom);
   obter("opcao-verdade").textContent = textos.verdade;
-  obter("opcao-mentira").textContent = textos.mentira;
+  obter("opcao-mentira").textContent = textos.botaoMentira;
   atualizarSom();
 
   try {
     [inicio, resultado, ...causos] = await Promise.all([
       lerJson(jogo.inicio), lerJson(jogo.resultado), ...jogo.causos.map(lerJson),
     ]);
+    obter("resultado-rotulo-acertos").textContent = resultado.rotuloAcertos;
+    obter("resultado-rotulo-erros").textContent = resultado.rotuloErros;
+    obter("recomecar").textContent = textos.recomecar;
     for (const [i, causo] of causos.entries()) {
       if (typeof causo.verdade !== "boolean") throw new Error(jogo.causos[i]);
       trilha.append(document.createElement("span"));

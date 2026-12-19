@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f3bd5a">
   <title></title>
-  <link rel="stylesheet" href="estilo.css?v=perguntas">
-  <script defer src="jogo.js?v=links"></script>
+  <link rel="stylesheet" href="estilo.css?v=acoes-corrigidas">
+  <script defer src="jogo.js?v=nome-palpite"></script>
 </head>
 <body>
   <main class="gibi" hidden>
@@ -50,15 +50,35 @@
         <a id="fonte" target="_blank" rel="noopener noreferrer"></a>
       </div>
 
-      <button id="seguir" class="seguir" type="button">
-        <span id="seguir-texto"></span><span aria-hidden="true">→</span>
-      </button>
+      <div class="acoes">
+        <button id="seguir" class="seguir" type="button">
+          <span id="seguir-texto"></span><span aria-hidden="true">&#8594;</span>
+        </button>
+      </div>
     </section>
 
     <footer class="rodape">
       <div id="trilha-rodadas" class="trilha-rodadas" aria-hidden="true"></div>
       <p id="placar" aria-live="polite"></p>
     </footer>
+
+    <section id="resultado" class="resultado" aria-labelledby="resultado-titulo" hidden>
+      <h1 id="resultado-titulo" tabindex="-1"></h1>
+      <dl class="resultado-placar">
+        <div>
+          <dt id="resultado-rotulo-acertos"></dt>
+          <dd id="resultado-acertos"></dd>
+        </div>
+        <div>
+          <dt id="resultado-rotulo-erros"></dt>
+          <dd id="resultado-erros"></dd>
+        </div>
+      </dl>
+      <p id="resultado-fala"></p>
+      <div class="acoes">
+        <button id="recomecar" class="seguir" type="button"></button>
+      </div>
+    </section>
 
     <audio id="musica" preload="none" loop></audio>
   </main>

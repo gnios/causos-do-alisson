@@ -1,9 +1,8 @@
 {
-  "rotulo": "Resultado",
-  "titulo": "Tu acertou {pontos} de {total}!",
+  "titulo": "Fim do jogo!",
+  "acertos": "{pontos} de {total}",
+  "rotuloAcertos": "Acertos",
+  "rotuloErros": "Erros",
   "falaPerfeita": "Nem a conversa da padaria te pega mais, mah!",
-  "fala": "Agora imagina se o Alisson começasse só com “eu tava indo comprar pão…”",
-  "carimbo": "{pontos}/{total}",
-  "cor": "#f3bd5a",
-  "ilustracao": "assets/pao.png"
+  "fala": "Se fosse o Alisson contando esses causos, quantos tu acha que acertava?"
 }
