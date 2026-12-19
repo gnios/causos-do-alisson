@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3bd5a">
+  <title></title>
+  <link rel="stylesheet" href="estilo.css?v=links">
+  <script defer src="carta.js"></script>
+</head>
+<body>
+  <main class="gibi" hidden>
+    <header class="topo"><span id="cabecalho"></span></header>
+    <div class="cabecalho"><h1 id="saudacao"></h1></div>
+
+    <div class="quadro abertura" aria-hidden="true">
+      <i class="brilho brilho-um"></i><i class="brilho brilho-dois"></i><i class="brilho brilho-tres"></i>
+      <div class="recorte"><img id="retrato" width="299" height="248" alt="" hidden></div>
+      <div class="arte"><img id="ilustracao" width="250" height="200" alt="" hidden></div>
+    </div>
+
+    <article class="carta" aria-labelledby="saudacao">
+      <div id="carta-texto"></div>
+      <footer><p id="assinatura"></p></footer>
+    </article>
+
+    <div class="legenda">
+      <p id="convite" class="fala"></p>
+      <a class="seguir" href="./"><span id="botao"></span><span aria-hidden="true">→</span></a>
+    </div>
+  </main>
+</body>
+</html>

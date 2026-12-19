@@ -230,12 +230,6 @@ h1 {
 
 .fala, .revelacao p { margin: 0 auto; max-width: 47ch; }
 .fala { font-size: clamp(1rem, 3.6vw, 1.25rem); line-height: 1.4; font-weight: 700; text-wrap: pretty; }
-.ponte {
-  margin: 0 0 .5rem;
-  color: var(--ouro);
-  font: 700 clamp(1.35rem, 4.5vw, 2rem)/1.1 Georgia, serif;
-  text-wrap: balance;
-}
 .palpites { display: grid; grid-template-columns: 1fr 1.3fr; gap: .58rem; margin-top: .95rem; }
 .opcao, .seguir {
   min-height: 48px;
@@ -252,7 +246,7 @@ h1 {
 .opcao [aria-hidden] { margin-right: .12rem; font-size: 1.1em; }
 .verdade { background: var(--verde); }
 .mentira { background: var(--rosa); }
-.seguir { display: inline-flex; gap: .65rem; justify-content: center; align-items: center; margin-top: .85rem; padding-inline: 1.15rem; background: var(--ouro); }
+.seguir { display: inline-flex; gap: .65rem; justify-content: center; align-items: center; margin-top: .85rem; padding-inline: 1.15rem; background: var(--ouro); text-decoration: none; }
 
 .revelacao h2 {
   margin: 0 0 .4rem;

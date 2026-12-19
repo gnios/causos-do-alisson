@@ -92,18 +92,7 @@ function tocarEfeito(acertou) {
 
 function mostrarInicio() {
   prepararQuadro(inicio);
-  quadro.classList.add("abertura");
-  titulo.textContent = inicio.carta.saudacao;
-  const textoCarta = obter("carta-texto");
-  for (const texto of inicio.carta.paragrafos) {
-    const paragrafo = document.createElement("p");
-    paragrafo.textContent = texto;
-    textoCarta.append(paragrafo);
-  }
-  obter("assinatura").textContent = inicio.carta.assinatura;
-  obter("carta").hidden = false;
-  obter("ponte").textContent = inicio.titulo;
-  obter("ponte").hidden = false;
+  titulo.textContent = inicio.titulo;
   fala.textContent = causos.length ? inicio.fala : jogo.textos.semCausos;
   obter("seguir-texto").textContent = jogo.textos.comecar;
   seguir.hidden = !causos.length;
@@ -131,9 +120,6 @@ function mostrarPergunta() {
 }
 
 function comecar() {
-  quadro.classList.remove("abertura");
-  obter("ponte").hidden = true;
-  obter("carta").hidden = true;
   if (somPreferido && musica.paused) tocar(musica);
   ordem = [...causos];
   if (jogo.embaralhar) {
