@@ -230,6 +230,7 @@ h1 {
 
 .fala, .revelacao p { margin: 0 auto; max-width: 47ch; }
 .fala { font-size: clamp(1rem, 3.6vw, 1.25rem); line-height: 1.4; font-weight: 700; text-wrap: pretty; }
+.legenda:has(.palpites:not([hidden])) .fala { max-width: none; text-align: left; }
 .palpites { display: grid; grid-template-columns: 1fr 1.3fr; gap: .58rem; margin-top: .95rem; }
 .opcao, .seguir {
   min-height: 48px;
