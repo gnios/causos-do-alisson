@@ -1,0 +1,11 @@
+{
+  "lugar": "Quixadá",
+  "titulo": "Parece nome de romance",
+  "fala": "Rachel de Queiroz batizou a fazenda Não Me Deixes em homenagem a um romance que ela publicou com esse mesmo título.",
+  "verdade": false,
+  "revelacao": "O nome já existia antes de Rachel herdar a fazenda. Segundo o histórico do ICMBio, veio de um pedido de família feito a um parente que tinha abandonado as terras.",
+  "fonte": "ICMBio",
+  "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/caatinga/lista-de-ucs/rppn-nao-me-deixes/arquivos/rppn_nao_me_deixes_pm.pdf/@@download/file#page=16",
+  "cor": "#e78e80",
+  "ilustracao": "assets/livro.png"
+}

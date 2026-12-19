@@ -1,0 +1,11 @@
+{
+  "lugar": "Fortaleza",
+  "titulo": "O bode que virou peça de museu",
+  "fala": "Um bode chamado Ioiô ficou tão famoso nas ruas de Fortaleza que, depois de morrer, foi empalhado e ganhou lugar no Museu do Ceará.",
+  "verdade": true,
+  "revelacao": "O Ioiô vivia indo da Praia do Peixe, hoje Praia de Iracema, até o Centro. Depois da morte, em 1931, acabou no acervo do Museu do Ceará.",
+  "fonte": "Secretaria da Cultura do Ceará",
+  "url": "https://www.ce.gov.br/secult/2012/12/11/museu-do-ceara-integra-a-serie-museus-brasileiros-organizada-pelo-instituto-cultural-j-safra/",
+  "cor": "#f3bd5a",
+  "ilustracao": "assets/bode.png"
+}

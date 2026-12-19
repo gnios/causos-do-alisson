@@ -1,0 +1,44 @@
+{
+  "inicio": "slides/inicio.json",
+  "resultado": "slides/resultado.json",
+  "causos": [
+    "slides/01-bode-ioio.json",
+    "slides/02-labirinto.json",
+    "slides/03-pau-da-bandeira.json",
+    "slides/04-jericoacoara.json",
+    "slides/05-profetas-da-chuva.json",
+    "slides/06-nao-me-deixes.json"
+  ],
+  "embaralhar": true,
+  "assets": {
+    "retrato": "assets/alisson-recortado.png",
+    "textura": "assets/papel.png",
+    "musica": "assets/forro-do-causo.mp3",
+    "acerto": "assets/acerto.wav",
+    "erro": "assets/erro.wav"
+  },
+  "textos": {
+    "tituloPagina": "Verdade ou mentira deslavada? · Causos do Alisson",
+    "cabecalho": "Causos do Alisson",
+    "rotuloSom": "Som do jogo",
+    "somLigado": "Som ligado",
+    "somDesligado": "Som desligado",
+    "rotuloPainel": "Palpites e revelação",
+    "verdade": "Verdade",
+    "mentira": "Mentira deslavada",
+    "carimboVerdade": "VERDADE",
+    "carimboMentira": "MENTIRA\nDESLAVADA",
+    "acertou": "Acertou!",
+    "errou": "Caiu nessa!",
+    "veredito": "{reacao} {resposta}.",
+    "comecar": "Começar o jogo",
+    "proximo": "Próximo causo",
+    "verResultado": "Ver resultado",
+    "recomecar": "Jogar de novo",
+    "rodada": "Causo {atual}/{total} · {lugar}",
+    "placarInicial": "Rodadas · {total}",
+    "placar": "Acertos · {pontos}/{total}",
+    "semCausos": "Adicione um arquivo à lista de causos em jogo.json para começar.",
+    "erroAoCarregar": "Confira os arquivos JSON e atualize a página."
+  }
+}

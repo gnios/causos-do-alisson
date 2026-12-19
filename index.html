@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3bd5a">
+  <title></title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="jogo.js"></script>
+</head>
+<body>
+  <main class="gibi" hidden>
+    <header class="topo">
+      <span id="cabecalho"></span>
+      <button id="som" class="som" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9h4l5-4v14l-5-4H4z"></path>
+          <path id="ondas" d="M17 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12" hidden></path>
+          <path id="risco" d="m17 9 5 6m0-6-5 6"></path>
+        </svg>
+        <span id="som-texto"></span>
+      </button>
+    </header>
+
+    <div class="cabecalho">
+      <p id="rodada" class="rodada" hidden></p>
+      <h1 id="titulo" tabindex="-1"></h1>
+    </div>
+
+    <div id="quadro" class="quadro" aria-hidden="true">
+      <i class="brilho brilho-um"></i><i class="brilho brilho-dois"></i><i class="brilho brilho-tres"></i>
+      <div class="recorte"><img id="retrato" width="299" height="248" alt="" fetchpriority="high" hidden></div>
+      <div class="arte">
+        <div id="cartelas" class="cartelas" hidden>
+          <span id="cartela-verdade"></span>
+          <span id="cartela-mentira"></span>
+        </div>
+        <img id="ilustracao" width="250" height="200" alt="" hidden>
+        <span id="carimbo" class="carimbo" hidden></span>
+      </div>
+    </div>
+
+    <section id="painel" class="legenda">
+      <p id="fala" class="fala"></p>
+
+      <div id="palpites" class="palpites" hidden>
+        <button class="opcao verdade" type="button" data-palpite="true"><span aria-hidden="true">✓</span> <span id="opcao-verdade"></span></button>
+        <button class="opcao mentira" type="button" data-palpite="false"><span aria-hidden="true">×</span> <span id="opcao-mentira"></span></button>
+      </div>
+
+      <div id="revelacao" class="revelacao" hidden>
+        <h2 id="veredito" tabindex="-1"></h2>
+        <p id="explicacao"></p>
+        <a id="fonte" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+
+      <button id="seguir" class="seguir" type="button">
+        <span id="seguir-texto"></span><span aria-hidden="true">→</span>
+      </button>
+    </section>
+
+    <footer class="rodape">
+      <div id="trilha-rodadas" class="trilha-rodadas" aria-hidden="true"></div>
+      <p id="placar" aria-live="polite"></p>
+    </footer>
+
+    <audio id="musica" preload="none" loop></audio>
+  </main>
+</body>
+</html>

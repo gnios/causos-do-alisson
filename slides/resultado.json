@@ -1,0 +1,9 @@
+{
+  "rotulo": "Resultado",
+  "titulo": "Tu acertou {pontos} de {total}!",
+  "falaPerfeita": "Nem a conversa da padaria te pega mais, mah!",
+  "fala": "Agora imagina se o Alisson começasse só com “eu tava indo comprar pão…”",
+  "carimbo": "{pontos}/{total}",
+  "cor": "#f3bd5a",
+  "ilustracao": "assets/pao.png"
+}

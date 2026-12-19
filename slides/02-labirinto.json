@@ -1,0 +1,11 @@
+{
+  "lugar": "Beberibe",
+  "titulo": "Cadê a saída, mah?",
+  "fala": "O labirinto das falésias do Morro Branco foi cavado por pescadores pra despistar os fiscais que apareciam na praia.",
+  "verdade": false,
+  "revelacao": "Essa foi inventada pro jogo. O labirinto é uma formação natural nas falésias de areia colorida. Hoje dá pra percorrer a trilha a pé.",
+  "fonte": "Secretaria do Meio Ambiente do Ceará",
+  "url": "https://www.ce.gov.br/sema/monumento-natural-das-falesias-de-beberibe/",
+  "cor": "#ed985e",
+  "ilustracao": "assets/falesias.png"
+}
